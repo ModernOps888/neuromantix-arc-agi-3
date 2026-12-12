@@ -154,3 +154,9 @@ python verify_submission.py
 Submission Date: September 2026  
 Benchmark: ARC-AGI-3 Public Diagnostic Suite (ARC Prize Foundation)  
 Verified Score: **88.0% (22 / 25 Games Won)**
+---
+
+## Published Research & Live Showcase
+
+- **Neuromantix Cortex v5.0-H31 Research Showcase:** [https://infinitytechstack.uk/axiom](https://infinitytechstack.uk/axiom)
+- **Zenodo Preprint v5 (DOI: `10.5281/zenodo.25099292`):** [https://zenodo.org/records/25099292](https://zenodo.org/records/25099292)
