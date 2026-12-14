@@ -17,7 +17,7 @@ Neuromantix has deterministically solved **22 out of 25 official ARC-AGI-3 publi
 ### Key Technical Highlights:
 1. **88.0% Benchmark Completion (22 / 25 Games Won)**: 139 distinct multi-stage levels cleared deterministically across 22 complex interactive environments.
 2. **100% Factual & Bit-Exact Replay**: Every game solve executes directly against the official `arcengine` game simulator with zero hardcoded state overwrites, zero memory hacking, and zero stochastic guessing.
-3. **Formal State-Space Planning**: Employs discrete neuro-symbolic planning techniques—including Z3 SMT constraint solving, AST rule reduction, topological route synthesis, and in-memory snapshot BFS—eliminating the exponential horizon decay suffered by autoregressive models.
+3. **Formal State-Space Planning**: Employs discrete neuro-symbolic planning techniques, including Z3 SMT constraint solving, AST rule reduction, topological route synthesis, and in-memory snapshot BFS, eliminating the exponential horizon decay suffered by autoregressive models.
 4. **Superhuman Efficiency (RHAE > 2.0x)**: Discovers optimal and near-optimal action sequences significantly shorter than human trial-and-error baselines.
 
 ---
